@@ -8,7 +8,7 @@
 
 # Explicit tags and multi-platform digests let Dependabot propose runtime and base-image updates.
 # Keep the Ruby tag in sync with .ruby-version and both build stages on the same Debian release.
-FROM docker.io/library/node:26.13.1-trixie-slim@sha256:e6bedef217677b276c591795e169840edd9096dbf13f29df8ef8d1856b8820bc AS node
+FROM docker.io/library/node:26.13.1-trixie-slim@sha256:abe7e5a82b61a8ef67b315b85497c9e65173387ccf2f4a029248184b8e020be5 AS node
 
 FROM docker.io/library/ruby:3.4.13-slim-trixie@sha256:03e203fab47d495a1d0046d10040db89367b361328ecd4af469f0433e2dd9ce1 AS base
 
