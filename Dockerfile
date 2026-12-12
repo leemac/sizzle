@@ -10,7 +10,7 @@
 # Keep the Ruby tag in sync with .ruby-version and both build stages on the same Debian release.
 FROM docker.io/library/node:26.14.0-trixie-slim@sha256:0266f6c9d930c7e62881a56f737231ea23fc02b0e96703da0784a09032f71389 AS node
 
-FROM docker.io/library/ruby:3.4.13-slim-trixie@sha256:03e203fab47d495a1d0046d10040db89367b361328ecd4af469f0433e2dd9ce1 AS base
+FROM docker.io/library/ruby:3.4.13-slim-trixie@sha256:d1495ff8630c2f86d61f9bda1b8951851f90274aa840c7e62e97876f7c4b3130 AS base
 
 # Rails app lives here
 WORKDIR /rails
