@@ -53,7 +53,7 @@ group :development do
   gem "web-console"
 end
 
-gem "inertia_rails", "~> 3.23"
+gem "inertia_rails", "~> 3.24"
 gem "anthropic", "~> 2.16"
 gem "nokogiri", "~> 1.19"
 
